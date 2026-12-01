@@ -4,7 +4,7 @@ sites:
     force_search_ahead: true
     last_known_mirror: gmatv61.live
     failed_since: 2026-09-03 19:11
-    failed_days: 82
+    failed_days: 89
     potentially_dead: true
   Flixer(flixer.*):
     last_known_mirror: flixer.gd
@@ -28,8 +28,8 @@ sites:
     last_known_mirror: turkifsaclub130.sbs
     success_since: 2026-07-04 19:31
   Jmanga (jmanga.*):
-    last_known_mirror: jmanga.coach
-    success_since: 2026-11-20 13:08
+    last_known_mirror: jmanga.gripe
+    success_since: 2026-12-01 03:36
   iNat TV (inattv*.xyz):
     last_known_mirror: inattv1331.xyz
     success_since: 2026-11-23 01:10
@@ -96,18 +96,16 @@ sites:
     success_since: 2026-06-17 08:47
   Mapple-1 (mapple.*):
     last_known_mirror: mapple.fun
-    failed_since: 2026-10-29 01:11
-    failed_days: 27
-    potentially_dead: true
+    success_since: 2026-12-01 03:36
   Mapple-2 (mapplee.com):
     # probably with another domain name scheme
     last_known_mirror: mapple.fun
     accept_antibot: true
     success_since: 2026-09-17 13:13
   Cimcime (cimcime*.live):
-    last_known_mirror: cimcime185.live
+    last_known_mirror: cimcime188.live
     accept_antibot: true
-    success_since: 2026-11-23 01:10
+    success_since: 2026-12-01 03:36
   PatronGol / Patronspor (patrongol*.cfd):
     last_known_mirror: patrongol42.cfd
     accept_antibot: true
@@ -125,10 +123,10 @@ sites:
     force_search_ahead: true
     success_since: 2026-11-10 01:09
   Selcuksportshd:
-    last_known_mirror: www.selcuksportshd34d51bc052.xyz
+    last_known_mirror: www.selcuksportshda991deb66e.xyz
     accept_antibot: true
     force_search_ahead: true
-    success_since: 2026-11-19 19:07
+    success_since: 2026-12-01 03:36
   Royaltv:
     last_known_mirror: royaltv40.com
     success_since: 2026-11-10 01:09
@@ -165,8 +163,8 @@ sites:
     force_search_ahead: true
     success_since: 2026-11-07 19:07
   Dahahizli (dahahizli*.live):
-    last_known_mirror: dahahizli172.live
-    success_since: 2026-11-23 01:10
+    last_known_mirror: dahahizli175.live
+    success_since: 2026-12-01 03:36
   7tv (7tv*.com):
     last_known_mirror: 7tv066.com
     success_since: 2026-07-28 13:36
@@ -199,7 +197,7 @@ sites:
     # Fake Taraftarium24
     last_known_mirror: taraftarium24canlimacyayini.online
     failed_since: 2026-10-08 19:12
-    failed_days: 47
+    failed_days: 54
     potentially_dead: true
   Patron Futbol (patronfutbol*.cfd):
     last_known_mirror: patronfutbol67.cfd
@@ -208,8 +206,8 @@ sites:
     last_known_mirror: macvardi283.com
     success_since: 2026-09-29 01:29
   Sporlig TV (sporligtv*.live):
-    last_known_mirror: sporligtv630.live
-    success_since: 2026-10-14 19:12
+    last_known_mirror: sporligtv631.live
+    success_since: 2026-12-01 03:36
   Galyatv (galyatv*.com):
     last_known_mirror: galyatv17.com
     force_search_ahead: true
@@ -229,7 +227,7 @@ sites:
   Kralsports HD (kralsportshd*.xyz):
     last_known_mirror: kralsportshd8.xyz
     failed_since: 2026-10-11 13:13
-    failed_days: 44
+    failed_days: 51
     potentially_dead: true
   KickAssAnime (kaa.*):
     # initial_domain: kaa.to
@@ -243,7 +241,7 @@ sites:
     pattern_changed: true
     non_pattern_mirror: www.google.com
     failed_since: 2026-10-15 07:18
-    failed_days: 41
+    failed_days: 47
     potentially_dead: true
   Xsportv (xsportv-*.xyz):
     last_known_mirror: www.xsportv-de596bbe2f.xyz
@@ -258,13 +256,13 @@ sites:
     last_known_mirror: justintvizle736.top
     success_since: 2026-10-09 01:35
   Turkifsalife (turkifsalife*.blog):
-    last_known_mirror: turkifsalife73.lat
-    success_since: 2026-11-11 07:10
+    last_known_mirror: turkifsalifent1.site
+    success_since: 2026-12-01 03:36
   Rtally link (rtally.link):
     initial_domain: rtally.xyz
     last_known_mirror: www.rtally.xyz
     failed_since: 2026-11-05 01:10
-    failed_days: 20
+    failed_days: 27
     potentially_dead: true
   Trgooltv (trgooltv*.top):
     last_known_mirror: trgooltv73.top
@@ -272,7 +270,7 @@ sites:
   Taratv (taratv*.shop):
     last_known_mirror: taratv51.shop
     failed_since: 2026-11-07 01:09
-    failed_days: 18
+    failed_days: 25
     potentially_dead: true
   Kacakspor (kacakspor*.com):
     last_known_mirror: www.kacakspor5.com
@@ -298,7 +296,7 @@ sites:
   Pelitcanlitv (pelitcanlitv*.com):
     last_known_mirror: pelitcanlitv.com
     failed_since: 2026-10-11 19:11
-    failed_days: 44
+    failed_days: 51
     potentially_dead: true
   MMA Box (mmabox.*):
     last_known_mirror: mmabox.me
@@ -354,7 +352,7 @@ sites:
   Kodaman TV (kodamantv*.com):
     last_known_mirror: kodamantv21.com
     failed_since: 2026-11-03 01:09
-    failed_days: 22
+    failed_days: 29
     potentially_dead: true
   HarbiTV (harbitv*.live):
     last_known_mirror: harbitv9.live
@@ -388,8 +386,8 @@ sites:
     last_known_mirror: macboxtv29.xyz
     success_since: 2026-11-20 07:10
   Taraftarium24 (taraftarium1**.*):
-    last_known_mirror: taraftarium1089.xyz
-    success_since: 2026-11-19 01:09
+    last_known_mirror: taraftarium24.io
+    success_since: 2026-12-01 03:36
   Piabet TV (piatv*.site):
     last_known_mirror: piatv2.site
     success_since: 2026-09-18 13:12
@@ -427,19 +425,17 @@ sites:
     last_known_mirror: canlitribun938.top
     success_since: 2026-10-09 01:35
   CôBe Phim (cobephim.*):
-    last_known_mirror: cobephim.wiki
-    success_since: 2026-11-21 07:08
+    last_known_mirror: cobephim.art
+    success_since: 2026-12-01 03:36
   dizipalorjinal (dizipalorjinal*.com):
-    last_known_mirror: dizipalorjinal22.com
-    success_since: 2026-11-19 01:09
+    last_known_mirror: dizipalorjinal25.com
+    success_since: 2026-12-01 03:36
   Pornocudayi (pornocudayi*.com):
     last_known_mirror: pornocudayi69.com
-    failed_since: 2026-10-28 13:11
-    failed_days: 27
-    potentially_dead: true
+    success_since: 2026-12-01 03:36
   Turkifsa (turkifsa*.best):
-    last_known_mirror: turkifsa25.best
-    success_since: 2026-11-21 07:08
+    last_known_mirror: turkifsa28.best
+    success_since: 2026-12-01 03:36
   Hadi TV (hadibettv*.com):
     last_known_mirror: hadibettv14.com
     success_since: 2026-11-23 13:10
@@ -450,14 +446,14 @@ sites:
     last_known_mirror: patronhd10.cfd
     success_since: 2026-10-21 13:14
   TulipBet TV (tulipbettv*.com):
-    last_known_mirror: tulipbettv117.com
-    success_since: 2026-10-23 13:12
+    last_known_mirror: tulipbettv120.com
+    success_since: 2026-12-01 03:36
   Patronsaha (patronsaha*.cfd):
     last_known_mirror: patronsaha3.cfd
     success_since: 2026-11-19 01:09
   BlackToon (blacktoon*.com):
-    last_known_mirror: blacktoon510.com
-    success_since: 2026-11-19 07:10
+    last_known_mirror: blacktoon511.com
+    success_since: 2026-12-01 03:36
   Pasgoliptv (pasgoliptv*.site):
     last_known_mirror: pasgoliptv44.site
     heuristic_history:
@@ -466,8 +462,8 @@ sites:
     non_pattern_mirror: www.google.com
     success_since: 2026-10-28 13:11
   Taraftarium24bjk27 (taraftarium24bjk*.com):
-    last_known_mirror: taraftarium24bjk30.com
-    success_since: 2026-11-19 01:09
+    last_known_mirror: taraftarium24bjk33.com
+    success_since: 2026-12-01 03:36
   Inagaming TV (inagamingtv*.com):
     last_known_mirror: inagamingtv293.com
     success_since: 2026-11-06 07:10
@@ -497,8 +493,8 @@ sites:
     last_known_mirror: sampiyon.tv
     success_since: 2026-11-11 13:08
   Syosetu (syosetu.*):
-    last_known_mirror: syosetu.zone
-    success_since: 2026-11-20 13:08
+    last_known_mirror: syosetu.toys
+    success_since: 2026-12-01 03:36
   Drama İzle (dramadizilerim*.com):
     initial_domain: dramadizilerim.com
     last_known_mirror: dramadizilerim1.com
@@ -506,7 +502,7 @@ sites:
   character.ai (character.*):
     last_known_mirror: character.ai
     failed_since: 2026-11-13 13:08
-    failed_days: 12
+    failed_days: 18
     potentially_dead: true
   mangaraw.ac (mangaraw.*):
     last_known_mirror: mangaraw.ai
